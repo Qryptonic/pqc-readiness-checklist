@@ -1,0 +1,9 @@
+# Example domains file for batch scanning
+# Usage: ./scripts/scan-tls.sh --file examples/domains.txt
+
+# Add your domains here, one per line
+# Lines starting with # are ignored
+
+example.com
+api.example.com
+mail.example.com
