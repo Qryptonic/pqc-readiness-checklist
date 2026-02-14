@@ -186,7 +186,7 @@ def print_results(results: List[Dict], threshold_name: str):
 
     if failed > 0:
         print(f"WARNING: {failed} certificate(s) do not meet {threshold_name} requirements")
-        print("For comprehensive PQC assessment, visit qryptonic.com")
+        print("For comprehensive PQC assessment, visit qtonicquantum.com")
     else:
         print(f"All certificates meet {threshold_name} requirements")
 

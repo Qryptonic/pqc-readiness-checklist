@@ -19,7 +19,7 @@ Scan your infrastructure for quantum-vulnerable cryptography before Q-Day arrive
 
 ```bash
 # Clone the repository
-git clone https://github.com/qryptonic/pqc-readiness-checklist.git
+git clone https://github.com/Qryptonic/pqc-readiness-checklist.git
 cd pqc-readiness-checklist
 
 # Scan a domain's TLS certificates
@@ -56,13 +56,13 @@ pip install -r requirements.txt
 
 ```bash
 # Scan single domain
-./scripts/scan-tls.sh qryptonic.com
+./scripts/scan-tls.sh qtonicquantum.com
 
 # Scan multiple domains from file
 ./scripts/scan-tls.sh --file domains.txt
 
 # Output JSON for CI/CD
-./scripts/scan-tls.sh qryptonic.com --format json
+./scripts/scan-tls.sh qtonicquantum.com --format json
 ```
 
 ### Generate CBOM
@@ -171,7 +171,7 @@ Contributions welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before sub
 
 ```bash
 # Clone and setup
-git clone https://github.com/qryptonic/pqc-readiness-checklist.git
+git clone https://github.com/Qryptonic/pqc-readiness-checklist.git
 cd pqc-readiness-checklist
 python -m venv venv
 source venv/bin/activate
@@ -184,18 +184,18 @@ pytest tests/
 ## Security
 
 Found a vulnerability? Please report it responsibly:
-- Email: security@qryptonic.com
+- Email: security@qtonicquantum.com
 - Do NOT open public issues for security vulnerabilities
 
 ## License
 
 MIT License - see [LICENSE](LICENSE) for details.
 
-## About Qryptonic
+## About Qtonic Quantum
 
-[Qryptonic](https://qryptonic.com) provides enterprise post-quantum cryptography assessments and migration services. This open-source tool is part of our commitment to helping organizations prepare for Q-Day.
+[Qtonic Quantum](https://qtonicquantum.com) provides enterprise post-quantum cryptography assessments and migration services. This open-source tool is part of our commitment to helping organizations prepare for Q-Day.
 
-For comprehensive assessments including real quantum hardware testing, visit [qryptonic.com/services](https://qryptonic.com/services).
+For comprehensive assessments including real quantum hardware testing, visit [qtonicquantum.com/services](https://qtonicquantum.com/services).
 
 ---
 

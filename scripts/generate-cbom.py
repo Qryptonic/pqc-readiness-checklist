@@ -241,7 +241,7 @@ def output_text(assets: List[Dict], summary: Dict):
         print()
 
     print("=" * 60)
-    print("For comprehensive PQC assessment, visit qryptonic.com")
+    print("For comprehensive PQC assessment, visit qtonicquantum.com")
     print("=" * 60)
 
 

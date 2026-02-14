@@ -72,4 +72,4 @@ For comprehensive PQC readiness assessment including:
 - Real quantum hardware vulnerability testing
 - CBOM with complete dependency mapping
 
-Visit [qryptonic.com/services](https://qryptonic.com/services)
+Visit [qtonicquantum.com/services](https://qtonicquantum.com/services)

@@ -232,6 +232,6 @@ if [[ "$FORMAT" == "text" ]]; then
     echo "Scan complete. ${#DOMAINS[@]} domain(s) checked."
     echo ""
     echo "For comprehensive PQC assessment including"
-    echo "internal infrastructure, visit qryptonic.com"
+    echo "internal infrastructure, visit qtonicquantum.com"
     echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 fi

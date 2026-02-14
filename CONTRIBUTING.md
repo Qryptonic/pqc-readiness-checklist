@@ -85,6 +85,6 @@ test: add tests for key strength analyzer
 ## Questions?
 
 - Open a discussion on GitHub
-- Email: developers@qryptonic.com
+- Email: developers@qtonicquantum.com
 
 Thank you for contributing!
